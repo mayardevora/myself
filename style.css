@@ -1,0 +1,51 @@
+/* Your CSS styles here */
+body {
+    background-color: dodgerblue;
+}
+h1 {
+    font-family: Cambria;
+    color: dimgray;
+    font-size: large;
+}
+p{
+    font-family: Cambria;
+    color: dimgray;
+    font-size: small;
+
+}
+h2{
+    font-family: Cambria;
+    color:dimgray;
+    font-size: medium;
+}
+h3{
+    font-family: Cambria;
+    color: dimgray;
+    font-size: medium;
+}
+nav ul {
+    list-style-type: none; 
+    margin: 0;            
+    padding: 0;           
+    overflow: hidden; 
+    background-color: lightsteelblue;
+}
+nav ul{
+    float: left;
+}
+nav ul li a {
+    display: block;      
+    color: gray;        
+    text-align: center;  
+    padding: 14px 16px;  
+    text-decoration: none;
+}
+nav ul li a:hover {
+    background-color: antiquewhite;
+    color: black;
+}
+img { 
+    border-radius: 8px;
+    max-width: 100%;
+    height: auto;
+}
